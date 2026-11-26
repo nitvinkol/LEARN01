@@ -1,0 +1,153 @@
+﻿Point ID,Act,Design point,Description,Placement status,Anchor X (px),Anchor Y (px)
+1.01,1,Tea stall,"Clear accumulated garbage, empty bins, sort waste and reopen Fernandes’ stall.",Existing landmark (approximate),148,3418
+1.02,1,Grocery shop,"Remove spoiled food, flies and entrance obstructions.",Existing landmark (approximate),435,3423
+1.03,1,Pedestrian crossing,Remove broken glass and create a safe route for a schoolgirl.,Existing landmark (approximate),142,3636
+1.04,1,Pothole road,Expose pothole and clear access for repair workers.,Existing landmark (approximate),486,3636
+1.05,1,Delivery truck lane,Remove obstructions for deliveries.,Existing landmark (approximate),753,3545
+1.06,1,Storm drain,Unblock plastic and food waste before rainfall.,Proposed or story interaction,634,3778
+1.07,1,Silver River drainage connection,Discover where Maple Street’s stormwater flows.,Existing landmark (approximate),824,3855
+1.08,1,CAN Depot,Return collection cart and unlock permanent home base.,Existing landmark (approximate),312,3170
+1.09,1,First municipal record,Maya finds an incomplete route entry.,Proposed or story interaction,460,3264
+2.01,2,Market entrance,Remove garbage and reopen market.,Existing landmark (approximate),1472,3239
+2.02,2,Vegetable market lane,Clear rotten vegetables and packaging.,Existing landmark (approximate),1193,3364
+2.03,2,Elderly shopper rescue,Help shopper who slips and restore walkway.,Proposed or story interaction,1281,3500
+2.04,2,Broken crate area,Remove crates obstructing entrances.,Existing landmark (approximate),1406,3452
+2.05,2,Flower market,Clean stalls and unblock drainage.,Existing landmark (approximate),1571,3389
+2.06,2,Market collection point,Restore bins and send recyclables for processing.,Proposed or story interaction,1705,3480
+2.07,2,Night-watchman,Learn about discontinued night collection.,Proposed or story interaction,1009,3446
+2.08,2,Kitten rescue alley,Rescue two kittens beneath waste.,Proposed or story interaction,1778,3293
+2.09,2,Abandoned service road,Discover downhill route to the ghats.,Existing landmark (approximate),1861,3537
+3.01,3,Main ghat steps,Clear stone staircase.,Existing landmark (approximate),2205,3341
+3.02,3,Washerwomen’s area,Restore access to water.,Existing landmark (approximate),2114,3523
+3.03,3,Riverbank cleanup,Remove floating plastic and soggy food.,Proposed or story interaction,2043,3761
+3.04,3,Leela’s ferry jetty,Clear bottles and tangled ropes.,Existing landmark (approximate),2429,3770
+3.05,3,Turtle rescue mudbank,Free turtle from plastic net.,Proposed or story interaction,2855,3844
+3.06,3,Large drain outfall,Unblock outlet connected to Maple Street.,Existing landmark (approximate),1852,3668
+3.07,3,Old municipal stone jetty,Discover stamped iron mooring rings.,Existing landmark (approximate),2812,3580
+3.08,3,Leela’s story,Learn of night barges travelling upstream.,Proposed or story interaction,2690,3722
+3.09,3,Riverbank collection point,Install permanent bins.,Existing landmark (approximate),2045,3415
+3.1,3,Ferry departure,Board Leela’s ferry.,Existing landmark (approximate),2648,3807
+4.01,4,Ferry landing,Arrive on opposite bank.,Proposed or story interaction,2884,2781
+4.02,4,Main park entrance,Clear gates.,Proposed or story interaction,2864,2077
+4.03,4,Swing area,Remove broken glass.,Existing landmark (approximate),2241,2196
+4.04,4,Slide area,Remove sharp objects.,Existing landmark (approximate),2398,2230
+4.05,4,Playground,"Clear weeds, waste and tangled plastic.",Existing landmark (approximate),2486,2077
+4.06,4,Old locked gate,Discover closed park section.,Proposed or story interaction,2722,2134
+4.07,4,River-fed pond,Remove litter and restore ducks’ habitat.,Existing landmark (approximate),2477,2398
+4.08,4,River inlet and drainage,Restore circulation.,Proposed or story interaction,2094,2503
+4.09,4,Old maintenance cover,Flag unusual cover for inspection.,Proposed or story interaction,2795,2474
+4.1,4,Family picnic area,Restore recreational space.,Existing landmark (approximate),2670,2256
+4.11,4,Mrs. Rao’s flower garden,Recover beds and old photograph.,Proposed or story interaction,2188,2545
+4.12,4,Old maintenance service road,Discover historic connection to East Canal.,Existing landmark (approximate),2062,2639
+5.01,5,Canal promenade,Clear plastic and food waste.,Existing landmark (approximate),1935,2438
+5.02,5,First storm drain,Unblock before rainfall.,Proposed or story interaction,1301,2565
+5.03,5,Drainage channel,Restore rainwater flow.,Existing landmark (approximate),1582,2369
+5.04,5,Old cracked municipal pipe,Discover discontinued infrastructure and report damage.,Proposed or story interaction,1676,2415
+5.05,5,Second storm drain,Prevent flooding.,Proposed or story interaction,1753,2591
+5.06,5,Flooded residential houses,Clear contaminated waste and family entrance.,Existing landmark (approximate),1403,2111
+5.07,5,Residential collection point,Restore bins.,Existing landmark (approximate),1261,2568
+5.08,5,Blocked canal road,Remove branches and garbage.,Proposed or story interaction,1349,2705
+5.09,5,Emergency vehicle access,Reopen vehicle route.,Proposed or story interaction,1761,2662
+5.1,5,Old municipal service road,Learn of late-night vehicles.,Proposed or story interaction,1889,2673
+5.11,5,Canal–river confluence,Storm carries waste into wetlands.,Existing landmark (approximate),1159,2747
+6.01,6,Boat landing,Arrive with Leela.,Existing landmark (approximate),384,2702
+6.02,6,Polluted reed beds,"Remove plastic, bottles and foam.",Existing landmark (approximate),190,1983
+6.03,6,Mudflat trail,Clear safe path.,Proposed or story interaction,82,2295
+6.04,6,Bird-counting area,Meet Anu and students.,Existing landmark (approximate),463,2349
+6.05,6,Heron nesting tree,Remove fishing line and plastic without disturbing heron.,Existing landmark (approximate),247,2293
+6.06,6,Fishing spot,Meet retired worker D’Souza.,Existing landmark (approximate),679,2656
+6.07,6,Blocked water channel,Clear branches and waste.,Proposed or story interaction,909,2131
+6.08,6,Inner marsh pools,Restore water circulation and wildlife habitat.,Existing landmark (approximate),545,2003
+6.09,6,Wooden boardwalk,Clear litter.,Existing landmark (approximate),278,2188
+6.1,6,Bird observation point,Restore viewing area.,Existing landmark (approximate),710,2142
+6.11,6,Boat waste loading area,Load waste onto Leela’s boat.,Existing landmark (approximate),551,2702
+6.12,6,Wetland collection point,Install bins.,Proposed or story interaction,838,2577
+6.13,6,D’Souza’s revelation,Learn of his former work at sorting yard.,Proposed or story interaction,685,2753
+7.01,7,Abandoned sorting hall,Clear mixed waste.,Existing landmark (approximate),392,1338
+7.02,7,Medical waste area,Separate contaminated and medical waste safely.,Existing landmark (approximate),136,1423
+7.03,7,Old worker stations,Remove broken equipment.,Proposed or story interaction,304,1557
+7.04,7,Recycling conveyor,Clear and restart belt.,Existing landmark (approximate),520,1455
+7.05,7,Disconnected conveyor,Discover separate shift’s belt.,Proposed or story interaction,614,1332
+7.06,7,Back service gate,Reveal industrial exit.,Proposed or story interaction,716,1185
+7.07,7,Abandoned railway spur,Trace line toward river.,Existing landmark (approximate),85,1449
+7.08,7,Old municipal river jetty,Find matching stamped mooring rings.,Proposed or story interaction,57,1722
+7.09,7,Paper and plastic storage yard,Sort recyclable materials.,Existing landmark (approximate),420,1602
+7.1,7,Records storage area,Recover route ledger.,Existing landmark (approximate),849,1312
+7.11,7,Worker safety station,Help injured worker and restore safe workspace.,Proposed or story interaction,665,1509
+7.12,7,Old safety notice board,Recover faded warning.,Proposed or story interaction,773,1491
+7.13,7,Workers’ memorial display,Restore badge and crew photograph.,Existing landmark (approximate),824,1619
+7.14,7,Truck loading area,Resume transport of recyclables.,Existing landmark (approximate),881,1727
+7.15,7,D’Souza’s story,Learn of sealed shipments and reassigned workers.,Proposed or story interaction,923,1565
+8.01,8,Apartment entrance,Clear access.,Existing landmark (approximate),1165,1398
+8.02,8,Apartment staircase,Remove bags.,Existing landmark (approximate),1312,1500
+8.03,8,Residential collection point,Restore bins.,Proposed or story interaction,1349,1611
+8.04,8,School route,Clear garbage and glass.,Proposed or story interaction,1085,1713
+8.05,8,Local clinic,Clear entrance and drainage.,Existing landmark (approximate),1776,1409
+8.06,8,Residential vehicle lane,Restore delivery and emergency access.,Existing landmark (approximate),1861,1605
+8.07,8,Community hall entrance,Remove waste.,Existing landmark (approximate),1491,1526
+8.08,8,Community gathering space,Restore meeting hall.,Existing landmark (approximate),1523,1631
+8.09,8,Residents’ photographs,Recover images of former neighborhood.,Proposed or story interaction,1625,1395
+8.1,8,Displaced families’ accounts,Learn about emergency relocations.,Proposed or story interaction,1616,1670
+8.11,8,Old relocation route,Discover connection to Central Station.,Proposed or story interaction,1946,1676
+9.01,9,Main station entrance,Clear commuter access.,Existing landmark (approximate),2432,1415
+9.02,9,Passenger walkway,Restore pedestrian route.,Existing landmark (approximate),2162,1494
+9.03,9,Railway platform,Help child retrieve school bag.,Existing landmark (approximate),2688,1369
+9.04,9,Taxi stand,Clear blocked lanes.,Proposed or story interaction,2776,1440
+9.05,9,Emergency access lane,Remove waste around barrier.,Proposed or story interaction,2889,1284
+9.06,9,Old municipal service lane,Learn about covered night trucks.,Proposed or story interaction,2858,1116
+9.07,9,Rear station waste area,Remove food attracting rats.,Proposed or story interaction,2534,1188
+9.08,9,Station recycling points,Restore paper and plastic bins.,Proposed or story interaction,2108,1315
+9.09,9,Manager’s office,Recover municipal route index.,Proposed or story interaction,2494,1247
+9.1,9,Railway bridge,Reveal connection across Silver River.,Existing landmark (approximate),2611,1597
+9.11,9,Northern service route,Trace network toward landfill.,Existing landmark (approximate),2920,1043
+10.01,10,Landfill entrance,Clear workers’ access.,Proposed or story interaction,2957,1000
+10.02,10,Main waste sorting grounds,Separate recyclable and hazardous materials.,Existing landmark (approximate),2557,466
+10.03,10,Sanitation worker collection area,Help isolate dangerous waste.,Proposed or story interaction,2384,571
+10.04,10,Landfill collection point,Restore safe collection.,Proposed or story interaction,2696,562
+10.05,10,Large plastic waste field,Clear unused land.,Existing landmark (approximate),2392,361
+10.06,10,Old boundary fence,Reveal restricted boundary.,Existing landmark (approximate),2770,310
+10.07,10,Sector 7 warning sign,Identify former recovery facility.,Existing landmark (approximate),2898,264
+10.08,10,Abandoned concrete facility,Observe sealed structure from outside.,Existing landmark (approximate),2858,179
+10.09,10,Old loading bay,Identify possible shipment destination.,Proposed or story interaction,2861,449
+10.1,10,Ruined barge jetty,Discover stone jetty.,Existing landmark (approximate),2778,855
+10.11,10,Abandoned waste mound,Recover recyclable materials.,Existing landmark (approximate),2636,384
+10.12,10,Abandoned municipal vehicle,Uncover vehicle.,Proposed or story interaction,2455,429
+10.13,10,Damaged records cabinet,Recover incomplete transfer forms.,Proposed or story interaction,2597,551
+10.14,10,Landfill drainage channel,Restore surrounding drainage.,Proposed or story interaction,2276,898
+10.15,10,Land reclamation area,Prepare soil and plant trees.,Proposed or story interaction,2168,364
+10.16,10,Sector 7 revelation,"Learn of reported accident and closure seventeen years earlier, circumstances remain unresolved.",Proposed or story interaction,2864,636
+11.01,11,Main civic square,Clear public space.,Existing landmark (approximate),1381,710
+11.02,11,Central fountain,Restore surroundings.,Existing landmark (approximate),1568,776
+11.03,11,Square drainage points,Unblock drains.,Proposed or story interaction,1293,827
+11.04,11,Festival approach road,Clear festival route.,Existing landmark (approximate),1960,909
+11.05,11,Festival collection points,Restore bins.,Proposed or story interaction,1747,861
+11.06,11,Riverfront promenade,Hang lanterns and decorations.,Existing landmark (approximate),1486,949
+11.07,11,Ferry landing,Leela arrives with market flowers.,Proposed or story interaction,1031,926
+11.08,11,Children’s activity area,Remove broken glass.,Proposed or story interaction,1241,696
+11.09,11,Public information board,Show rehabilitation projects.,Proposed or story interaction,1651,557
+11.1,11,Festival grounds,Manage festival waste.,Existing landmark (approximate),1787,739
+11.11,11,River lantern area,Leela collects lanterns downstream.,Proposed or story interaction,1693,994
+11.12,11,Municipal archive discovery,Learn of council agenda and missing report.,Existing landmark (approximate),1872,338
+11.13,11,Ceremony stage,Prepare stage.,Existing landmark (approximate),1815,688
+11.14,11,Sanitation workers’ recognition,Celebrate D’Souza and crews.,Existing landmark (approximate),1946,753
+11.15,11,Forgotten Block discovery,Identify neighborhood without regular collection.,Proposed or story interaction,1077,824
+12.01,12,Remote boat landing,Arrive with Leela.,Existing landmark (approximate),284,929
+12.02,12,Buried access road,Clear only road.,Proposed or story interaction,773,804
+12.03,12,Neighborhood entrance,Restore access.,Proposed or story interaction,651,812
+12.04,12,First collection point,Introduce regular collection.,Proposed or story interaction,489,838
+12.05,12,Residential houses,Restore access.,Existing landmark (approximate),244,534
+12.06,12,Children’s school road,Clear dangerous debris.,Existing landmark (approximate),568,628
+12.07,12,Old service road,Discover historical network connection.,Proposed or story interaction,835,509
+12.08,12,Blocked neighborhood drain,Restore flow to river.,Proposed or story interaction,102,861
+12.09,12,Flood prevention area,Prevent water entering homes.,Proposed or story interaction,213,705
+12.1,12,Abandoned community park,Clear entrance.,Existing landmark (approximate),352,705
+12.11,12,Children’s playground,Restore equipment and space.,Existing landmark (approximate),443,682
+12.12,12,Community flower garden,Mrs. Rao brings plants.,Proposed or story interaction,574,756
+12.13,12,Locked maintenance gate,Discover historic route connection.,Existing landmark (approximate),557,824
+12.14,12,Final collection point,Complete infrastructure.,Proposed or story interaction,764,906
+12.15,12,Old municipal notice,Recover missing report reference.,Proposed or story interaction,693,321
+12.16,12,Return to Maple Street,Connect all restored locations.,Existing landmark (approximate),324,3205
+12.17,12,Citywide network activation,Illuminate route and river.,Existing landmark (approximate),815,733
+12.18,12,Final collection route,Witness restored city life.,Existing landmark (approximate),264,3784
+12.19,12,CAN Depot epilogue,Preserve records and submit archive request.,Existing landmark (approximate),582,3153
+12.2,12,Unresolved Sector 7 mystery,End with city restored but history unresolved.,Existing landmark (approximate),2892,344
